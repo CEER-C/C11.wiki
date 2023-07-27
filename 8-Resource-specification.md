@@ -14,7 +14,7 @@
 
 
 
-## A]   DOAR OF HOPPER DOWN PART (  for servo motor 1)
+## A]   DOAR OF HOPPER DOWN PART (  for servo motor- 1)
 ### v=l * b * h
 
 ### =5 * 1.8 * 0.2
